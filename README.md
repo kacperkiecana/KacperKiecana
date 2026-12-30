@@ -2,7 +2,6 @@
 - 🏫 I am **Sound Design** student at AMKP in Cracow and **Environmental Engineering** student at AGH.
 - 💻 My specialties are **field recordings** and **recording music**.
 - 🎮 Member of **AGH Code Industry**.
-- 🎶 Also **pianist** and **drums** player.
 
 📞 ***Contact with me:*** 
 
